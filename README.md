@@ -1,2 +1,2 @@
 # Ark-Handyman-Solutions
-Ark Solutions is proud to provide dependable home improvement, remodeling, handyman, and exterior cleaning services throughout Northeast Tennessee and Western North Carolina.
+Ark Solutions is a locally owned home improvement company serving Northeast Tennessee and Western North Carolina. We specialize in remodeling, handyman services, electrical, plumbing, carpentry, drywall, flooring, painting, tile, kitchen and bathroom renovations, deck construction and repairs, pressure washing, window cleaning, gutter cleaning, and general home maintenance. We provide honest pricing, quality workmanship, and free estimates.
