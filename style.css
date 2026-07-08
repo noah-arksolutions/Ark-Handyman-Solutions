@@ -12,10 +12,12 @@ body{
 }
 
 .hero{
-    url("file_000000001524722fb82e60f71a2726e0.png")
-    background-size:cover;
-    background-position:center;
-    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+        url("file_000000001524722fb82e60f71a2726e0.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
 }
 
 nav{
